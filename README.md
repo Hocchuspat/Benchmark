@@ -5,7 +5,7 @@
 | Операционная система | Скачать |
 |---|---|
 | macOS (Apple Silicon) | [Скачать](https://github.com/Hocchuspat/Benchmark/releases/download/v1.0.2/Benchmark-1.0.2-macOS-arm64.zip) |
-| Windows (x64) | [Скачать]([ссылка-на-файл](https://github.com/Hocchuspat/Benchmark/releases/download/v1.0.2/Benchmark-1.0.1-Windows-amd64.zip)) |
+| Windows (x64) | [Скачать](https://github.com/Hocchuspat/Benchmark/releases/download/v1.0.2/Benchmark-1.0.1-Windows-amd64.zip) |
 
 [Все версии и история изменений](https://github.com/Hocchuspat/Benchmark/releases)
 
